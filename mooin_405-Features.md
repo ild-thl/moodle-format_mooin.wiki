@@ -26,3 +26,11 @@ Folgende voreingestellte Farbpaletten sind wählbar:
 * in den globalen Settings können die mooin-Kacheln Badge-Kachel + Link im Kursindex (3), Zertifikate-Kachel + Link im Kursindex (4), im Community-Bereich die letzter Beitrag-Kachel + Link im Kursindex und die Teilnehmenden-Kachel + Link im Kursindex für alle Kurse bereitgestellt oder ausgeblendet werden 
 ![globale-settings1](https://github.com/user-attachments/assets/a5ccecdd-d54d-41d6-9e4d-70986202597f)
 
+### Lokale Optionen in den Kurssettings
+* in den Kurssettings können alle 7 Elemente ein- und ausgeblendet werden, sofern sie global verfügbar sind
+![coursesettings](https://github.com/user-attachments/assets/07f61706-d551-44c0-8c15-f9dadee30987)
+
+## Prefix für Kapitel und Lektionen ein- und ausblenden
+* in den Kurssettings können die Prefixe für Kapitel und Lektionen ein- und ausgeblendet werden
+![chapternbr](https://github.com/user-attachments/assets/6f3598f2-a753-4e6c-bcbe-e4df5714b9ae)
+![ausblenden](https://github.com/user-attachments/assets/d6817f2d-15e7-4aa7-8db9-4eda9d4e7204)
