@@ -18,16 +18,16 @@ Folgende voreingestellte Farbpaletten sind wählbar:
 * TODO
 
 ## Systemweite und lokale Option, mooin-Features anzuzeigen
-* folgende eingerahmte mooin-Kacheln sind zum ein- und ausblenden verfügbar: 
+* folgende eingerahmte mooin-Elemente sind zum konfigurieren verfügbar: 
 ![feature1-marked](https://github.com/user-attachments/assets/6df803d7-34c4-474a-ae3f-8d209d71e9ec)
 ![feature2-marked](https://github.com/user-attachments/assets/74ac21a1-8bb7-4176-b93f-7455ee403f55)
 
 ### Systemweite Optionen
-* in den globalen Settings können die mooin-Kacheln Badge-Kachel + Link im Kursindex (3), Zertifikate-Kachel + Link im Kursindex (4), im Community-Bereich die letzter Beitrag-Kachel + Link im Kursindex und die Teilnehmenden-Kachel + Link im Kursindex für alle Kurse bereitgestellt oder ausgeblendet werden 
+* in den globalen Settings können die mooin-Kacheln Badge-Kachel + Link im Kursindex (3), Zertifikate-Kachel + Link im Kursindex (4), im Community-Bereich die letzter Beitrag-Kachel + Link im Kursindex und die Teilnehmenden-Kachel + Link im Kursindex **für alle Kurse bereitgestellt oder ausgeblendet** werden 
 ![globale-settings1](https://github.com/user-attachments/assets/a5ccecdd-d54d-41d6-9e4d-70986202597f)
 
 ### Lokale Optionen in den Kurssettings
-* in den Kurssettings können alle 7 Elemente ein- und ausgeblendet werden, sofern sie global verfügbar sind
+* in den Kurssettings können **alle 7 Elemente bereitgestellt oder ausgeblendet** werden, sofern sie global verfügbar sind
 ![coursesettings](https://github.com/user-attachments/assets/07f61706-d551-44c0-8c15-f9dadee30987)
 
 ## Prefix für Kapitel und Lektionen ein- und ausblenden
