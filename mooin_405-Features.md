@@ -1,4 +1,4 @@
-## Systemweite Farbschemen verwenden
+## Systemweite Farbschemen für das Kursformat verwenden
 
 * unter der URL settings /admin/settings.php?section=themesettingmooin4 sind globale Farbeistellungen für das mooin Kursformat einstellbar, es gibt voreingestellte Farbpaletten und die Möglichkeit, sich eine eigene zu erstellen
 
