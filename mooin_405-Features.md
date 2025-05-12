@@ -5,4 +5,7 @@
 ![colormenu](https://github.com/user-attachments/assets/70fea0a2-f68c-4531-b4e6-2804259e3514)
 
 Folgende voreingestellte Farbpaletten sind wählbar: 
-* 
+* mooin classic ![color-mooin](https://github.com/user-attachments/assets/ab6cdfa7-c4ed-4809-b1db-9069cd2136b9)
+* green ![color-green](https://github.com/user-attachments/assets/803a415b-84c6-428e-af87-c940932e2261)
+* blue ![color-blue](https://github.com/user-attachments/assets/24204e83-0afc-4440-9206-a52842dd108a)
+* pastell blue ![color-pastell-blue](https://github.com/user-attachments/assets/6669acad-d0ca-4dbd-b5ae-b90f1a679d34)
