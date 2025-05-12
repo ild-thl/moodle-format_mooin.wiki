@@ -1,6 +1,6 @@
 ## Systemweite Farbschemen für das Kursformat verwenden
 
-* unter der URL settings /admin/settings.php?section=themesettingmooin4 sind globale Farbeistellungen für das mooin Kursformat einstellbar, es gibt voreingestellte Farbpaletten und die Möglichkeit, sich eine eigene zu erstellen
+* unter den Settings zum theme mooin_405 unter der URL /admin/settings.php?section=themesettingmooin4 sind globale Farbeistellungen für das mooin Kursformat einstellbar, es gibt voreingestellte Farbpaletten und die Möglichkeit, sich eine eigene zu erstellen
 
 ![colormenu](https://github.com/user-attachments/assets/70fea0a2-f68c-4531-b4e6-2804259e3514)
 
@@ -12,3 +12,14 @@ Folgende voreingestellte Farbpaletten sind wählbar:
 * blue ![color-blue](https://github.com/user-attachments/assets/24204e83-0afc-4440-9206-a52842dd108a)
 
 * pastell blue ![color-pastell-blue](https://github.com/user-attachments/assets/6669acad-d0ca-4dbd-b5ae-b90f1a679d34)
+
+## mooin_405 theme ist nun ein Childtheme vom theme boost_union
+
+* TODO
+
+## Systemweite und lokale Option, mooin-Features anzuzeigen
+* folgende eingerahmte mooin-Kacheln sind zum ein- und ausblenden verfügbar: 
+![feature1-marked](https://github.com/user-attachments/assets/6df803d7-34c4-474a-ae3f-8d209d71e9ec)
+![feature2-marked](https://github.com/user-attachments/assets/74ac21a1-8bb7-4176-b93f-7455ee403f55)
+
+* in den globalen Kursformatsettings gibt es die Einstellung, welche Kacheln im Kursformat global nutzbar sind
