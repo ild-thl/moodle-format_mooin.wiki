@@ -5,3 +5,4 @@
 * im mobile view wird die Anzahl der neu erworbenen Zertifikate und Badges wieder korrekt angezeigt
 * Links im Kurs-Content haben am Ende nun ein 🔗-Symbol
 * ✔-icon ist wird nun wieder korrekt im course table (Inhaltsverzeichnis auf Startseite) angezeigt für abgeschlossene Lektionen
+* Modal "Du bist in der letzten Lektion angekommen" wird nicht mehr eingeblendet
