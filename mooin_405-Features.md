@@ -23,7 +23,7 @@ Folgende voreingestellte Farbpaletten sind wählbar:
 ![feature2-marked](https://github.com/user-attachments/assets/74ac21a1-8bb7-4176-b93f-7455ee403f55)
 
 ### Systemweite Optionen
-* in den globalen Settings können die mooin-Kacheln Badge-Kachel + Link im Kursindex (3), Zertifikate-Kachel + Link im Kursindex (4), im Community-Bereich die letzter Beitrag-Kachel + Link im Kursindex und die Teilnehmenden-Kachel + Link im Kursindex **für alle Kurse bereitgestellt oder ausgeblendet** werden 
+* in den globalen Settings können die mooin-Kacheln Badge-Kachel + Link im Kursindex (3), Zertifikate-Kachel + Link im Kursindex (4), im Community-Bereich die letzter Beitrag-Kachel + Link im Kursindex (6) und die Teilnehmenden-Kachel + Link im Kursindex (7) **für alle Kurse bereitgestellt oder ausgeblendet** werden 
 ![globale-settings1](https://github.com/user-attachments/assets/a5ccecdd-d54d-41d6-9e4d-70986202597f)
 
 ### Lokale Optionen in den Kurssettings
