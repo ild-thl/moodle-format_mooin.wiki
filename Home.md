@@ -1,5 +1,5 @@
 # mooin 4 Kursformat und Theme
-Mit diesem Kursformat startet die Kursansicht in der Kursübersichtsseite, auf der alle Kursinhalte in Kapiteln und Lektionen unterteilt aufgelistet sind und auch zugänglich sind. Die Kacheln auf der rechten Seite visualisieren Informationen, die sonst eher versteckt zugänglich sind. Die Seitenleiste links enthält alle Verknüpfungen zu allen Informationen nicht nur auf der Kursübersichtseite sondern auch in den Lektionen selbst.
+Mit diesem Kursformat startet die Kursansicht in der Kursübersichtsseite, auf der alle Kursinhalte in Kapiteln und Lektionen unterteilt aufgelistet sind und auch zugänglich sind. Die Kacheln auf der rechten Seite visualisieren Informationen, die sonst eher versteckt zugänglich sind. Die Seitenleiste links enthält alle Verknüpfungen zu allen Informationen nicht nur auf der Kursübersichtsseite sondern auch in den Lektionen selbst.
 
 ## Kursübersicht
 ### Desktop-Ansicht
