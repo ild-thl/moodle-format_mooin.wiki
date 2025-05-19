@@ -15,7 +15,7 @@ Folgende voreingestellte Farbpaletten sind wählbar:
 
 ## mooin_405 theme ist nun ein Childtheme vom theme boost_union
 
-* TODO
+* Insofern die Moodle Instanz Boost Union auch als Plattform-Design verwendet, können Features wie z.Bsp.  Fußzeileninformationen, Infobanner von boost_union verwendet werden. 
 
 ## Systemweite und lokale Option, mooin-Features anzuzeigen
 * folgende eingerahmte mooin-Elemente sind zum konfigurieren verfügbar: 
