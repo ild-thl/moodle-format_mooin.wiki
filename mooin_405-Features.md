@@ -1,8 +1,7 @@
 ## Systemweite Farbschemen für das Kursformat verwenden
 
 Folgende voreingestellte Farbpaletten sind wählbar: 
-| Palette          | Beispiel                                                                 |
-|---------------|----------------------------------------------------------------------|
+
 | Palette          | Beispiel                                                                 |
 |------------------|--------------------------------------------------------------------------|
 | mooin classic    | <img src="https://github.com/user-attachments/assets/ab6cdfa7-c4ed-4809-b1db-9069cd2136b9" width="600px" /> |
