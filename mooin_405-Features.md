@@ -28,11 +28,6 @@ Das Kursformat mooin kann an die Bedürfnisse der Moodle Instanz angepasst werde
 In den globalen Settings können die Elemente **für alle Kurse bereitgestellt oder ausgeblendet** werden. 
 ![globale-settings1](https://github.com/user-attachments/assets/a5ccecdd-d54d-41d6-9e4d-70986202597f)
 
-
-<img width="600" alt="image" src="https://github.com/user-attachments/assets/1bc0260f-4a45-4de9-a4dd-8840b08c209e" />
-<img width="600" alt="image" src="https://github.com/user-attachments/assets/43e53773-3b89-4a4c-9e1e-18affac62354" />
-
-
 ### Lokale Optionen in den Kurssettings
 * in den Kurssettings können **alle 7 Elemente bereitgestellt oder ausgeblendet** werden, sofern sie global verfügbar sind
 ![coursesettings](https://github.com/user-attachments/assets/07f61706-d551-44c0-8c15-f9dadee30987)
