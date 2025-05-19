@@ -37,5 +37,7 @@ Folgende voreingestellte Farbpaletten sind wählbar:
 
 ## Rollenbedingte Sichtbarkeit der Teilnehmenden-Liste auf der Kursstartseite
 * abhängig davon, ob die Moodle-Rolle die Berechtigung moodle/course:viewparticipants besitzt oder nicht, wird die Teilnehmenden-Liste angezeigt oder durch eine Default-Grafik mit Angabe der Teilnehmenden-Zahl ersetzt
-![has](https://github.com/user-attachments/assets/cf981ab3-b9b5-4dc6-857b-32875940ec68) ![not](https://github.com/user-attachments/assets/9b7aba6a-3c15-488c-8c95-05b05d7c11ac)
+![has](https://github.com/user-attachments/assets/16556f1f-00c0-47fa-b320-4f3b5d65ed4e) ![not](https://github.com/user-attachments/assets/9b7aba6a-3c15-488c-8c95-05b05d7c11ac)
+
+
 
