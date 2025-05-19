@@ -34,3 +34,8 @@ Folgende voreingestellte Farbpaletten sind wählbar:
 * in den Kurssettings können die Prefixe für Kapitel und Lektionen ein- und ausgeblendet werden
 ![chapternbr](https://github.com/user-attachments/assets/6f3598f2-a753-4e6c-bcbe-e4df5714b9ae)
 ![ausblenden](https://github.com/user-attachments/assets/d6817f2d-15e7-4aa7-8db9-4eda9d4e7204)
+
+## Rollenbedingte Sichtbarkeit der Teilnehmenden-Liste auf der Kursstartseite
+* abhängig davon, ob die Moodle-Rolle die Berechtigung moodle/course:viewparticipants besitzt oder nicht, wird die Teilnehmenden-Liste angezeigt oder durch eine Default-Grafik mit Angabe der Teilnehmenden-Zahl ersetzt
+![has](https://github.com/user-attachments/assets/cf981ab3-b9b5-4dc6-857b-32875940ec68) ![not](https://github.com/user-attachments/assets/9b7aba6a-3c15-488c-8c95-05b05d7c11ac)
+
