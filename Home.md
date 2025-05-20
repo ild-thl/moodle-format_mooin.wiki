@@ -11,6 +11,6 @@ Die Kacheln auf der rechten Seite visualisieren Informationen, die sonst eher ve
 ![mobile](https://github.com/user-attachments/assets/2bd4973c-ab8f-4ab1-852e-3d1f28198795)
 
 ## In der Lektion
-In diesem Kursformat wird der Lernfortschritt in der Lektion visualisiert. Die Navigation zu benachbarten Lektionen am Anfang und am Ende der Lektion ergänzt den Kursindex in der linken Seitenleiste. Für den Inhalt von Lektionen stehen unterschiedliche Bereichshervorhebungen zur Verfügung, und ausgewählte Aktivitäten werden nahtlos in die Lektion eingebettet. 
+In diesem Kursformat wird der Lernfortschritt in der Lektion visualisiert. Die Navigation zu benachbarten Lektionen am Anfang und am Ende der Lektion ergänzt den Kursindex in der linken Seitenleiste. Für den Inhalt von Lektionen stehen unterschiedliche [Bereichshervorhebungen](https://show.eduloop.de/loop/Bereichshervorhebungen) zur Verfügung, und ausgewählte Aktivitäten werden nahtlos in die Lektion eingebettet. 
 <img width="891" alt="image" src="https://github.com/user-attachments/assets/cf9b8c53-5f4d-491b-b4a4-381572417c0e" />
 
