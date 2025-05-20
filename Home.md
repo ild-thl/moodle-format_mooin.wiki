@@ -10,6 +10,6 @@ Mit diesem Kursformat startet die Kursansicht in der Kursübersichtsseite, auf d
 ![mobile](https://github.com/user-attachments/assets/2bd4973c-ab8f-4ab1-852e-3d1f28198795)
 
 ## In der Lektion
-In diesem Kursformat wird der Lernfortschritt in der Lektion visualisiert. Die Navigation in benachbarte Lektionen am Anfang und am Ende der Lektion ergänzen den Kursindex in der linken Seitenleiste. Für den Inhalt von Lektionen stehen unterschiedliech Bereichshervorhebungen zur verfügung und  ausgewählte Aktivitäten werden nahtlos in die Lektion eingebettet. 
+In diesem Kursformat wird der Lernfortschritt in der Lektion visualisiert. Die Navigation in benachbarte Lektionen am Anfang und am Ende der Lektion ergänzen den Kursindex in der linken Seitenleiste. Für den Inhalt von Lektionen stehen unterschiedliech Bereichshervorhebungen zur Verfügung und ausgewählte Aktivitäten werden nahtlos in die Lektion eingebettet. 
 <img width="892" alt="image" src="https://github.com/user-attachments/assets/b4ea77de-b8eb-4c92-8d59-0f63d6629597" />
 
