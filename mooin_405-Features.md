@@ -22,20 +22,18 @@ Das Kursformat mooin kann an die Bedürfnisse der Moodle Instanz angepasst werde
 
 ![feature1-marked](https://github.com/user-attachments/assets/6df803d7-34c4-474a-ae3f-8d209d71e9ec)
 ![feature2-marked](https://github.com/user-attachments/assets/74ac21a1-8bb7-4176-b93f-7455ee403f55)
-    *Abbildung: mooin-Elemente (umrahmt), die konfiguriert werden können: mooin-Kacheln Badge-Kachel (3), Zertifikate-Kachel (4), im Community-Bereich die letzter Beitrag-Kachel (6) und die Teilnehmenden-Kachel (7) und die entsrpechenden Links von (3-7) als Link im Kursindex (1)*  
+![ausblenden](https://github.com/user-attachments/assets/d6817f2d-15e7-4aa7-8db9-4eda9d4e7204)
+    *Abbildung: mooin-Elemente (umrahmt), die konfiguriert werden können: mooin-Kacheln Badge-Kachel (3), Zertifikate-Kachel (4), im Community-Bereich die letzter Beitrag-Kachel (6) die Teilnehmenden-Kachel (7) zusätzlich die entsprechenden Links von (3-7) im Kursindex (1) als auch die Kapitel- und Lektionprefixes*  
 
-### Systemweite Optionen
-In den globalen Settings können die Elemente **für alle Kurse bereitgestellt oder ausgeblendet** werden. 
+* In den globalen Settings können die Elemente (3-7) **für alle Kurse bereitgestellt oder ausgeblendet** werden. 
 ![globale-settings1](https://github.com/user-attachments/assets/a5ccecdd-d54d-41d6-9e4d-70986202597f)
 
-### Lokale Optionen in den Kurssettings
-* in den Kurssettings können **alle 7 Elemente bereitgestellt oder ausgeblendet** werden, sofern sie global verfügbar sind
+* in den Kurssettings können **alle Elemente bereitgestellt oder ausgeblendet** werden, sofern sie global verfügbar sind
 ![coursesettings](https://github.com/user-attachments/assets/07f61706-d551-44c0-8c15-f9dadee30987)
 
-## Prefix für Kapitel und Lektionen ein- und ausblenden
+### Prefix für Kapitel und Lektionen ein- und ausblenden
 * in den Kurssettings können die Prefixe für Kapitel und Lektionen ein- und ausgeblendet werden
 ![chapternbr](https://github.com/user-attachments/assets/6f3598f2-a753-4e6c-bcbe-e4df5714b9ae)
-![ausblenden](https://github.com/user-attachments/assets/d6817f2d-15e7-4aa7-8db9-4eda9d4e7204)
 
 ## Rollenbedingte Sichtbarkeit der Teilnehmenden-Liste auf der Kursstartseite
 * abhängig davon, ob die Moodle-Rolle die Berechtigung **moodle/course:viewparticipants** besitzt oder nicht, wird die Teilnehmenden-Liste angezeigt oder durch eine Default-Grafik mit Angabe der Teilnehmenden-Zahl ersetzt
