@@ -34,7 +34,7 @@ Insofern die Moodle Instanz Boost Union auch als Plattform-Design verwendet, kö
 * und viele mehr 
 
 verwendet werden. 
-
+<img width="674" alt="image" src="https://github.com/user-attachments/assets/c8ccd6c3-a24f-4e3c-a6d3-b220aa7b82e1" />
 
 ## Anzeigen und Ausblenden von mooin-Features  
 Das Kursformat mooin kann an die Bedürfnisse der Moodle Instanz angepasst werden, indem verschiedene Elemente auf Kursebene oder sogar direkt auf Systemebene ausgeblendet werden können. Folgende Komponenten sind davon betroffen:
