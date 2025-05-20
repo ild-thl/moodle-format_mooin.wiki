@@ -1,3 +1,16 @@
+Folgende neunen Features sind im Kursformat Mooin in der Version 405 verfügbar.
+1. Moodle 4.5 Kompatibilität
+2. [Systemweite Farbschemen](#systemweite-farbschemen-für-das-kursformat-verwenden)
+3. [Nutzung von Boost Union Theme Features](#mooin_405-theme-ist-nun-ein-childtheme-vom-theme-boost_union)
+4. [Anzeigen und Ausblenden von mooin-Features](#anzeigen-und-ausblenden-von-mooin-features)
+    * einzelne Kacheln
+    * einzelne Links
+    * Fortschrittsbalken
+    * News
+    * Kapitel- und Lektionprefixes
+
+5. [Rollenbedingte Sichtbarkeit der Teilnehmenden-Liste auf der Kursstartseite](#rollenbedingte-sichtbarkeit-der-teilnehmenden-liste-auf-der-kursstartseite)
+
 ## Systemweite Farbschemen für das Kursformat verwenden
 
 Folgende voreingestellte Farbpaletten sind wählbar: 
@@ -14,8 +27,14 @@ Unter den Settings zum theme mooin_405 unter der URL **/admin/settings.php?secti
 ![colormenu](https://github.com/user-attachments/assets/70fea0a2-f68c-4531-b4e6-2804259e3514)
 
 ## mooin_405 theme ist nun ein Childtheme vom theme boost_union
+Insofern die Moodle Instanz Boost Union auch als Plattform-Design verwendet, können Features wie z.Bsp.:  
+* Anzeigen oder Verbergen von Fußzeileninformationen
+* Hinzufügen von Infobannern
+* Verbergen von Knoten in der Primärnavigation
+* und viele mehr 
 
-* Insofern die Moodle Instanz Boost Union auch als Plattform-Design verwendet, können Features wie z.Bsp.  Fußzeileninformationen, Infobanner von boost_union verwendet werden. 
+verwendet werden. 
+
 
 ## Anzeigen und Ausblenden von mooin-Features  
 Das Kursformat mooin kann an die Bedürfnisse der Moodle Instanz angepasst werden, indem verschiedene Elemente auf Kursebene oder sogar direkt auf Systemebene ausgeblendet werden können. Folgende Komponenten sind davon betroffen:
@@ -28,12 +47,15 @@ Das Kursformat mooin kann an die Bedürfnisse der Moodle Instanz angepasst werde
 * In den globalen Settings können die Elemente (3-7) **für alle Kurse bereitgestellt oder ausgeblendet** werden. 
 ![globale-settings1](https://github.com/user-attachments/assets/a5ccecdd-d54d-41d6-9e4d-70986202597f)
 
-* in den Kurssettings können **alle Elemente bereitgestellt oder ausgeblendet** werden, sofern sie global verfügbar sind
+* in den Kurssettings können **alle Elemente bereitgestellt oder ausgeblendet** werden, sofern sie global verfügbar sind.
 ![image](https://github.com/user-attachments/assets/34b1238a-4291-4b80-916b-ef42ce3b8458)
 
 ## Rollenbedingte Sichtbarkeit der Teilnehmenden-Liste auf der Kursstartseite
-* abhängig davon, ob die Moodle-Rolle die Berechtigung **moodle/course:viewparticipants** besitzt oder nicht, wird die Teilnehmenden-Liste angezeigt oder durch eine Default-Grafik mit Angabe der Teilnehmenden-Zahl ersetzt
-![has](https://github.com/user-attachments/assets/16556f1f-00c0-47fa-b320-4f3b5d65ed4e) ![not](https://github.com/user-attachments/assets/9b7aba6a-3c15-488c-8c95-05b05d7c11ac)
+Nicht alle Moodle Instanzen werden von einer geschlossenen Gruppe an Teilnehmenden genutzt. Es gibt somit den Bedarf, dass Teilnehmenden nichr ohne weiteres sichtbar sein dürfen. Abhängig davon, ob die Moodle-Rolle die Berechtigung **moodle/course:viewparticipants** besitzt oder nicht, wird die Teilnehmenden-Liste angezeigt oder durch eine Default-Grafik mit Angabe der Teilnehmenden-Anzahl ersetzt
+| *mit Berechtigung*                                                                | *ohne Berechtigung*                                                                |
+|-------------------------------------------------------------------------------------|--------------------------------------------------------------------------------------|
+| ![has](https://github.com/user-attachments/assets/16556f1f-00c0-47fa-b320-4f3b5d65ed4e) | ![not](https://github.com/user-attachments/assets/9b7aba6a-3c15-488c-8c95-05b05d7c11ac) |
+
 
 
 
