@@ -29,11 +29,7 @@ Das Kursformat mooin kann an die Bedürfnisse der Moodle Instanz angepasst werde
 ![globale-settings1](https://github.com/user-attachments/assets/a5ccecdd-d54d-41d6-9e4d-70986202597f)
 
 * in den Kurssettings können **alle Elemente bereitgestellt oder ausgeblendet** werden, sofern sie global verfügbar sind
-![coursesettings](https://github.com/user-attachments/assets/07f61706-d551-44c0-8c15-f9dadee30987)
-
-### Prefix für Kapitel und Lektionen ein- und ausblenden
-* in den Kurssettings können die Prefixe für Kapitel und Lektionen ein- und ausgeblendet werden
-![chapternbr](https://github.com/user-attachments/assets/6f3598f2-a753-4e6c-bcbe-e4df5714b9ae)
+![image](https://github.com/user-attachments/assets/34b1238a-4291-4b80-916b-ef42ce3b8458)
 
 ## Rollenbedingte Sichtbarkeit der Teilnehmenden-Liste auf der Kursstartseite
 * abhängig davon, ob die Moodle-Rolle die Berechtigung **moodle/course:viewparticipants** besitzt oder nicht, wird die Teilnehmenden-Liste angezeigt oder durch eine Default-Grafik mit Angabe der Teilnehmenden-Zahl ersetzt
