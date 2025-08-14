@@ -8,3 +8,4 @@
 * ✔-icon ist wird nun wieder korrekt im course table (Inhaltsverzeichnis auf Startseite) angezeigt für abgeschlossene Lektionen
 * Modal "Du bist in der letzten Lektion dieses Kapitels angekommen" wird nicht mehr eingeblendet
 * Beim Duplizieren von Kursen, werden die Namen der Abschnitte des neuen Kurses angepasst. Das geschieht, damit die Namen der Lektionen Sinn ergeben, falls diese noch nicht manuell angepasst wurden. Das ist auch geschehen, wenn es sich um Kurse handelte, die ein anderes Format als das Mooin-Format hatten. Dieser Fehler tritt nun nicht mehr auf.
+* Settings für GeoNames-Einstellungen wieder hinzugefügt und die automatische Aktualisierung der User-Koordinaten repariert. Marker auf aktualisierter Teilnehmer*innen-Karte werden wieder angezeigt
