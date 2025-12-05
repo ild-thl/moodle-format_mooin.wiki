@@ -10,6 +10,7 @@ Folgende neuen Features sind im Kursformat Mooin in der Version 405 verfügbar.
     * Kapitel- und Lektionenpräfixe
 
 5. [Rollenbedingte Sichtbarkeit der Teilnehmenden-Liste auf der Kursstartseite](#rollenbedingte-sichtbarkeit-der-teilnehmenden-liste-auf-der-kursstartseite)
+6. Die blaue H5P Aktivität, die bereits im Moodle Core enthalten ist, wird nun genauso unterstützt, wie zuvor schon das Plugin H5P Plugin (Interaktiver Inhalt)
 
 ## Systemweite Farbschemata für das Kursformat verwenden
 
